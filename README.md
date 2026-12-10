@@ -1,30 +1,84 @@
-<h1 align="center">Hi 👋, I'm Tharun Draksham</h1>
-<img align="right" alt="coding" width="400" src="https://img.freepik.com/free-vector/cute-man-working-laptop-with-coffee-cartoon-vector-icon-illustration-people-technology-icon-concept-isolated-premium-vector-flat-cartoon-style_138676-3869.jpg?size=338&ext=jpg&ga=GA1.1.553209589.1713571200&semt=ais">
+# Hi 👋, I'm Draksham Tharun
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=draksham&label=Profile%20views&color=0e75b6&style=flat" alt="draksham" /> </p>
+\<h3 align="center">Software Engineer | SDE-2 @ Walmart Global Tech | Full Stack Developer\</h3>
 
-- 🔭 I’m a **Fullstack Developer**
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=draksham&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=draksham\&label=Profile%20views\&color=0e75b6\&style=flat)" alt="Profile Views" />
+\</p>
 
-- 🌱 I’m currently doing  **open cv and DSA**
+\<img align="right" alt="Coding" width="380" src="[https://img.freepik.com/free-vector/cute-man-working-laptop-with-coffee-cartoon-vector-icon-illustration-people-technology-icon-concept-isolated-premium-vector-flat-cartoon-style_138676-3869.jpg?size=338&ext=jpg&ga=GA1.1.553209589.1713571200&semt=ais](https://img.freepik.com/free-vector/cute-man-working-laptop-with-coffee-cartoon-vector-icon-illustration-people-technology-icon-concept-isolated-premium-vector-flat-cartoon-style_138676-3869.jpg?size=338\&ext=jpg\&ga=GA1.1.553209589.1713571200\&semt=ais)">
 
-- 💬 Ask me about **Webdevelopment and comepetetive coding**
+### 👨‍💻 About Me
 
-- 📫 How to reach me **drakshamtharun@gmail.com**
+- 💼 Currently working as an **SDE-2 at Walmart Global Tech**.
+- 🎓 Graduated with a B.Tech in Computer Science from **IIIT Lucknow (2026)**.
+- 🚀 Working as a **Full Stack Developer**, building scalable, reliable, and efficient applications.
+- 🌱 Exploring **System Design, AI, and emerging technologies**.
+- 💬 Ask me about **Java, React, TypeScript, Spring Boot, Web Development, and Competitive Programming**.
+- 🧠 Solved **500+ coding problems** across various platforms.
+- 📫 Reach me at: [**drakshamtharun@gmail.com**](mailto\:drakshamtharun@gmail.com)
+- ⚡ Fun fact: I love making new friends and connecting with people!
 
-- ⚡ Fun fact **I Love To Make Friends**
+\<br clear="all"/>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tharun-draksham-361285257/)
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/drakshamtharun)
+## 🌐 Connect With Me
+
+\<p align="left"> \<a href="[https://www.linkedin.com/in/tharun-draksham-361285257/](https://www.linkedin.com/in/tharun-draksham-361285257/)" target="\_blank"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a> \<a href="[https://twitter.com/drakshamtharun](https://twitter.com/drakshamtharun)" target="\_blank"> \<img src="[https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge\&logo=twitter\&logoColor=white)" alt="Twitter"/> \</a> \<a href="[https://github.com/draksham](https://github.com/draksham)" target="\_blank"> \<img src="[https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-100000?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a> \</p>
+
+## 💻 Tech Stack
+
+### Languages
 
 
 
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=draksham&show_icons=true&locale=en&layout=compact" alt="draksham" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=draksham&show_icons=true&locale=en" alt="draksham" /></p>
+\
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=draksham&" alt="draksham" /></p>
+
+### Frontend Development
+
+
+
+\
+
+
+### Backend Development
+
+
+
+
+\
+
+
+### Database & Cloud
+
+
+
+\
+
+
+### Tools & Technologies
+
+
+
+\
+
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=draksham&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=draksham\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="Draksham Tharun GitHub Stats" height="180"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=draksham&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=draksham\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" height="180"/>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=draksham&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=draksham\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<b>💻 Building things, solving problems, and learning something new every day!\</b>
+\</p>
